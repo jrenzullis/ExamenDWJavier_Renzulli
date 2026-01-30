@@ -1,0 +1,9 @@
+
+###> symfony/framework-bundle ###
+/.env.dev
+/var/
+/vendor/
+/node_modules/
+###< symfony/framework-bundle ###
+
+
